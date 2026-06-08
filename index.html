@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Michael Ayroso | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <span class="nav-logo">JM.</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-left">
+      <p class="hero-tag">Web Developer & IT Student</p>
+      <h1>Hi, I'm <br><span>John Michael</span></h1>
+      <p class="hero-sub">Student of <strong>Sir Jamel Pandiin</strong> — building websites and learning every day.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Say Hello</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="avatar-ring">
+        <img src="image.png" alt="John Michael Ayroso" />
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <span class="label">About Me</span>
+      <h2>A bit about <span>myself</span></h2>
+      <p>I'm a passionate IT student who enjoys building websites, designing user interfaces, and learning about system development. My goal is to create useful and visually appealing applications that make a difference.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="section-inner">
+      <span class="label">What I know</span>
+      <h2>My <span>Skills</span></h2>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <p>HTML</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <p>CSS</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <p>JavaScript</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">✏️</div>
+          <p>UI/UX Design</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">💡</div>
+          <p>Web Design</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🤝</div>
+          <p>Teamwork</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <span class="label">What I've built</span>
+      <h2>My <span>Projects</span></h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <h3>Siargao Travel App</h3>
+          <p>A tourism mobile app design showcasing destinations and booking features.</p>
+          <span class="tag">UI/UX</span>
+        </div>
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <h3>Student Management System</h3>
+          <p>A web-based system for managing student records and generating reports.</p>
+          <span class="tag">Web App</span>
+        </div>
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <h3>Portfolio Website</h3>
+          <p>A personal site to present my skills, achievements, and projects.</p>
+          <span class="tag">Web Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <div class="section-inner contact-inner">
+      <div class="contact-info">
+        <span class="label">Get in touch</span>
+        <h2>Let's <span>Connect</span></h2>
+        <ul class="contact-list">
+          <li><span>📧</span> johnlee@example.com</li>
+          <li><span>📱</span> +63 912 345 6789</li>
+          <li><span>📍</span> P-6, Magaud Loreto, Agusan del Sur</li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <input type="text" id="nameInput" placeholder="Your Name" autocomplete="name" />
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" id="emailInput" placeholder="Your Email" autocomplete="email" />
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <textarea id="messageInput" rows="4" placeholder="Your Message"></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+        <p class="form-success" id="formSuccess"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 <strong>John Michael Ayroso</strong>. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
